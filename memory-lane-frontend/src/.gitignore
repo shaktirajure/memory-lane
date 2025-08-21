@@ -1,0 +1,9 @@
+node_modules/
+dist/
+venv/
+__pycache__/
+*.pyc
+backend/storage/uploads/
+backend/storage/faiss/
+.DS_Store
+.vscode/

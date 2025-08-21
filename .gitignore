@@ -1,0 +1,15 @@
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# SQLite
+memory.db
+
+# Ollama / FAISS storage
+backend/storage/uploads/
+backend/storage/faiss/
